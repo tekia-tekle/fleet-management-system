@@ -1,0 +1,5 @@
+package org.fleetmanagement.webapi.utility;
+
+public enum Permission {
+    DRIVER_ADD,DRIVER_REMOVE,EMPLOYEE_ADD,EMPLOYEE_REMOVE,VEHICLE_ADD, VEHICLE_REMOVE,VEHICLE_REQUEST,VEHICLEREQUEST_TRACK
+}
